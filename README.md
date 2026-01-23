@@ -2,11 +2,6 @@
 
 A full-stack system for managing RFPs (Request for Proposals), comparing vendor proposals, and scoring them using AI. The platform receives proposals via email, extracts structured data, compares against requirements, and generates AI-driven scores and rankings.
 
-## Live On
-
-- **Frontend**: [https://auto-rfp-ai.vercel.app](https://auto-rfp-ai.vercel.app)
-- **Backend API**: [https://api-auto-rpf-ai.vercel.app](https://api-auto-rpf-ai.vercel.app)
-
 ---
 
 ## Table of Contents
